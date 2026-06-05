@@ -1,0 +1,12 @@
+.git
+.idea
+.env
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+docs/
+tests/
+*.md
+.dockerignore
+Makefile
